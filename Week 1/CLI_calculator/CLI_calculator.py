@@ -1,3 +1,9 @@
+"""
+CLI Calculator
+Built to practice control flow, functions,
+and structured problem-solving.
+"""
+
 # define sum
 def calc_sum(a, b):
     return a + b
